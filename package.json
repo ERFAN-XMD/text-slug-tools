@@ -1,0 +1,23 @@
+{
+  "name": "text-slug-tools",
+  "version": "1.0.0",
+  "description": "Slugify titles and clean social text, hashtags, mentions, and previews.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "slug",
+    "text",
+    "seo",
+    "social-media",
+    "nodejs"
+  ],
+  "author": "Erfan Ahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
